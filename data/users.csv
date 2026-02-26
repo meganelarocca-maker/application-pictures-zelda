@@ -1,0 +1,3 @@
+name,password,email,failed_login_attemps,logged_in,role
+megane,pbkdf2_sha256$WGc/16MUuKkwqzJSicRB8g==$MBGy9PGtaKSu7GC9VVrlPha9DwhxEEN5hoeiKQ16uVo=,megane@email.com,0,False,admin
+link,pbkdf2_sha256$tBnPy1OePFDOBFi6zZlryA==$kgaso1ljClgV37sfWxPADh12MSyi8mYHxpuR0kXuBX8=,link@email.com,0,False,user
